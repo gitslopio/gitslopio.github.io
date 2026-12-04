@@ -1,6 +1,6 @@
 @font-face { font-family: Rubik; src: url(Rubik-Regular.ttf); font-weight: 400; }
 @font-face { font-family: Rubik; src: url(Rubik-Bold.ttf); font-weight: 700; }
-:root { --base: #0b0b09; --sheet: #151512; --panel: #1f1f1b; --fg: #ecebe3; --fg2: #b3b2a8; --fg3: #8f8e85; --line: rgba(236, 235, 220, .1); --slop: #e3ecb2; --slop-ink: #171a0d; color-scheme: dark; }
+:root { --base: #0b0b0b; --sheet: #151515; --panel: #1f1f1f; --fg: #ececec; --fg2: #b3b3b3; --fg3: #8e8e8e; --line: rgba(255, 255, 255, .1); --slop: #e6e6e6; --slop-ink: #121212; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--base); color: var(--fg); font: 16px/1.65 Rubik, "Segoe UI", system-ui, sans-serif; }
 a { color: var(--slop); text-underline-offset: 2px; }
