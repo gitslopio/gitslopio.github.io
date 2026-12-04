@@ -1,0 +1,30 @@
+@font-face { font-family: Rubik; src: url(Rubik-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Rubik; src: url(Rubik-Bold.ttf); font-weight: 700; }
+:root { --base: #0b0b09; --sheet: #151512; --panel: #1f1f1b; --fg: #ecebe3; --fg2: #b3b2a8; --fg3: #8f8e85; --line: rgba(236, 235, 220, .1); --slop: #e3ecb2; --slop-ink: #171a0d; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--base); color: var(--fg); font: 16px/1.65 Rubik, "Segoe UI", system-ui, sans-serif; }
+a { color: var(--slop); text-underline-offset: 2px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 24px 80px; }
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+header.top img { width: 34px; height: 40px; transform: rotate(-4deg); }
+header.top b { font-size: 22px; transform: rotate(-1.5deg); display: inline-block; }
+header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+header.top nav a { color: var(--fg2); text-decoration: none; }
+header.top nav a:hover { color: var(--fg); }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -.8px; transform: rotate(-.8deg); transform-origin: left; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+p, li { color: var(--fg2); }
+.lead { font-size: 19px; max-width: 640px; }
+.shot { margin: 34px 0 6px; border: 1px solid var(--line); border-radius: 15px 13px 16px 12px; overflow: hidden; transform: rotate(.3deg); }
+.shot img { display: block; width: 100%; }
+.cap { color: var(--fg3); font-size: 13px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 15px 13px 16px 12px; padding: 16px 18px; }
+.card:nth-child(2n) { transform: rotate(.4deg); }
+.card b { display: block; margin-bottom: 4px; }
+.card p { margin: 0; font-size: 14.5px; }
+footer { margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--fg3); font-size: 13.5px; display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: var(--fg3); }
+.doc h2 { font-size: 19px; }
+.muted { color: var(--fg3); font-size: 14px; }
