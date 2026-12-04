@@ -1,5 +1,5 @@
 /* Slopio's site, in the app's look: greyscale, Rubik, a rounded sheet beside a sidebar,
-   and fat uneven corners that turn to goo on hover (smooth vector). The logo boils like liquid. */
+   and surfaces bent by smooth liquid noise (hovered pieces and the logo slowly flow). */
 @font-face { font-family: Rubik; src: url(Rubik-Regular.ttf); font-weight: 400; }
 @font-face { font-family: Rubik; src: url(Rubik-Medium.ttf); font-weight: 500; }
 @font-face { font-family: Rubik; src: url(Rubik-SemiBold.ttf); font-weight: 600; }
@@ -24,16 +24,9 @@ a:hover { text-decoration-color: var(--fg); }
 .w::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: var(--fill, var(--panel)); border: 1px solid var(--edge, transparent); border-radius: inherit;
-  transition: background .12s; pointer-events: none;
+  filter: url(#wob); transition: background .12s; pointer-events: none;
 }
-/* the goo: hovered surfaces slowly morph between blob shapes, smooth vector, no pixels */
-@keyframes goo {
-  0%   { border-radius: 16px 22px 14px 24px / 22px 15px 25px 14px; transform: rotate(-.15deg) scale(1); }
-  33%  { border-radius: 24px 14px 22px 16px / 15px 24px 14px 23px; transform: rotate(.25deg) scale(1.012, .992); }
-  66%  { border-radius: 14px 25px 17px 20px / 24px 17px 21px 15px; transform: rotate(-.1deg) scale(.994, 1.01); }
-  100% { border-radius: 16px 22px 14px 24px / 22px 15px 25px 14px; transform: rotate(-.15deg) scale(1); }
-}
-.w:hover::before { animation: goo 2.6s ease-in-out infinite; }
+.w:hover::before { filter: url(#wob-live); }
 svg.i { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 svg.i .fill { fill: currentColor; stroke: none; }
 
@@ -85,6 +78,6 @@ footer a:hover { color: var(--fg); }
   h1 { font-size: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .w:hover::before { animation: none; }
+  .w:hover::before { filter: url(#wob); }
   .brand img { filter: none; }
 }
